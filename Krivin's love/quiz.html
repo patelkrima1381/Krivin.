@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Love Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="card">
+    <h2>How well do you know Krima? 😘</h2>
+
+    <p>1. What is Krima’s favorite color?</p>
+    <button onclick="wrong()">Blue</button>
+    <button onclick="right()">Baby Pink 💖</button>
+
+    <p>2. Who does Krima love the most?</p>
+    <button onclick="right()">Kevin ❤️</button>
+    <button onclick="wrong()">Food</button>
+
+    <p>3. What is Krima’s favorite vacation place?</p>
+    <button onclick="wrong()">Mountains</button>
+    <button onclick="right()">Beach 🌴</button>
+
+    <p>4. When did we have our first hug?</p>
+    <button onclick="right()">When we met in person 🤗</button>
+    <button onclick="wrong()">On a video call</button>
+
+    <p>5. What does Krima miss the most?</p>
+    <button onclick="wrong()">Movies</button>
+    <button onclick="right()">Kevin’s hugs 🫶</button>
+
+    <p id="msg"></p>
+
+    <button class="btn" onclick="openLetter()">💌 Open Love Letter</button>
+    <a class="btn" href="index.html">Back Home</a>
+  </div>
+
+  <!-- Love Letter -->
+  <div id="letter">
+    <div class="letter-box">
+      <h2>My Love Kevin 💖</h2>
+      <p>
+        Happy 6 years my baby 🥰
+        Thank you for loving me, caring for me, and staying with me even in distance.
+        I promise to love you forever ❤️
+      </p>
+      <button class="btn" onclick="closeLetter()">Close 💕</button>
+    </div>
+  </div>
+
+  <script>
+    let score = 0;
+
+    function right() {
+      score++;
+      document.getElementById("msg").innerHTML =
+        "😍 Correct! Score: " + score;
+    }
+
+    function wrong() {
+      document.getElementById("msg").innerHTML =
+        "😂 Wrong! You need more Krima-love training!";
+    }
+
+    function openLetter() {
+      document.getElementById("letter").style.display = "block";
+    }
+
+    function closeLetter() {
+      document.getElementById("letter").style.display = "none";
+    }
+  </script>
+
+</body>
+
+</html>
